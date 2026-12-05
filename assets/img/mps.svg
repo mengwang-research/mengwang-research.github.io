@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Line drawing of three school buildings from different eras">
+<defs>
+<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern>
+<pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#fff" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="640" height="360" fill="#1c3f94"/>
+<rect width="640" height="360" fill="url(#g)"/>
+<rect width="640" height="360" fill="url(#G)"/>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 292H616" stroke-width="2.5"/>
+<path d="M58 292V178H232V292" fill="#fff" fill-opacity=".08"/>
+<path d="M46 180L145 116L244 180Z" fill="#fff" fill-opacity=".14"/>
+<path d="M134 128V100H156V142"/><path d="M128 100L145 80L162 100Z"/>
+<path d="M74 270V214Q83 202 92 214V270Z"/>
+<path d="M106 270V214Q115 202 124 214V270Z"/>
+<path d="M138 270V214Q147 202 156 214V270Z"/>
+<path d="M170 270V214Q179 202 188 214V270Z"/>
+<path d="M202 270V214Q211 202 220 214V270Z"/>
+<circle cx="145" cy="156" r="10"/>
+<path d="M272 292V196H452V292" fill="#fff" fill-opacity=".08"/>
+<path d="M262 196H462" stroke-width="4"/>
+<rect x="284" y="210" width="156" height="26"/>
+<path d="M310 210v26"/> <path d="M336 210v26"/> <path d="M362 210v26"/> <path d="M388 210v26"/> <path d="M414 210v26"/>
+<rect x="284" y="250" width="156" height="26"/>
+<path d="M310 250v26"/> <path d="M336 250v26"/> <path d="M362 250v26"/> <path d="M388 250v26"/> <path d="M414 250v26"/>
+<path d="M352 292V280H372V292"/>
+<path d="M492 292V170L604 150V292" fill="#fff" fill-opacity=".08"/>
+<path d="M484 172L612 148"/>
+<path d="M500 164.0l22 -4.1" stroke="#f2613f" stroke-width="5"/>
+<path d="M526 159.3l22 -4.1" stroke="#f2613f" stroke-width="5"/>
+<path d="M552 154.6l22 -4.1" stroke="#f2613f" stroke-width="5"/>
+<path d="M578 149.9l22 -4.1" stroke="#f2613f" stroke-width="5"/>
+<rect x="508" y="196" width="80" height="74"/>
+<path d="M534.7 196v74M561.3 196v74M508 233h80"/>
+</g>
+</svg>
