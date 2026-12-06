@@ -85,10 +85,19 @@
             may ask before opening them, and they can be slow to load from elsewhere.</p>
         </div>
 
+        <nav class="groups" aria-label="Platform groups">
+          <a href="#urban">Urban scale</a>
+          <a href="#stock">Building-stock scale</a>
+          <a href="#building">Building scale</a>
+        </nav>
+
+        <section class="group" id="urban" aria-labelledby="urban-h">
+          <div class="group-head"><h3 id="urban-h">Urban scale</h3><p>City and district models of energy demand, infrastructure and planning.</p></div>
+
         <article class="plat" id="shanghai-energy-map">
           <div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="Shanghai Energy Map with buildings coloured by heating energy use intensity" loading="lazy"></div>
           <div>
-            <h3>Shanghai Energy Map</h3>
+            <h4>Shanghai Energy Map</h4>
             <p>Interactive visualisation and spatial analysis of city-scale building energy patterns.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2022–present</dd></div>
@@ -101,7 +110,7 @@
         <article class="plat" id="world-model-sandbox">
           <div class="media empty"><svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l16 10-16 10z" fill="currentColor"/></svg><span>Video to be added</span></div>
           <div>
-            <h3>Shanghai Urban World Model Sandbox</h3>
+            <h4>Shanghai Urban World Model Sandbox</h4>
             <p>Dynamic multi-system urban modelling and spatiotemporal visualisation.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2026–present</dd></div>
@@ -110,10 +119,40 @@
           </div>
         </article>
 
+        <article class="plat" id="urban-digitalisation">
+          <div class="media"><img src="assets/img/urban-digitalisation.svg" alt="Isometric line drawing of city blocks" loading="lazy"></div>
+          <div>
+            <h4>Urban Digitalisation Platform</h4>
+            <p>High-resolution 3D visualisation of urban infrastructure.</p>
+            <dl class="tb">
+              <div><dt>Period</dt><dd>2025–present</dd></div>
+            </dl>
+            <a class="btn" href="http://8.138.56.183:8090/webgl/examples/webgl/gzModel.html" target="_blank" rel="noopener">Open live demo ↗</a>
+          </div>
+        </article>
+
+        <article class="plat" id="planning-toolkit">
+          <div class="media"><img src="assets/img/planning-toolkit.svg" alt="Line drawing of a district heating network" loading="lazy"></div>
+          <div>
+            <h4>Urban District Energy Planning Software Toolkit</h4>
+            <p>Two computational modules for energy demand prediction and energy system optimisation.</p>
+            <dl class="tb">
+              <div><dt>Period</dt><dd>2020–2021</dd></div>
+              <div><dt>Role</dt><dd>Development Lead</dd></div>
+              <div><dt>Media</dt><dd>Video on request</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        </section>
+
+        <section class="group" id="stock" aria-labelledby="stock-h">
+          <div class="group-head"><h3 id="stock-h">Building-stock scale</h3><p>Models of whole national building stocks, from schools in England to buildings across China under future climates.</p></div>
+
         <article class="plat" id="mps">
           <div class="media"><img src="assets/img/mps.svg" alt="Line drawing of three school buildings from different eras" loading="lazy"></div>
           <div>
-            <h3>Modelling Platform for Schools (MPS)</h3>
+            <h4>Modelling Platform for Schools (MPS)</h4>
             <p>Building-stock modelling platform for UK schools, integrating energy, indoor environmental quality
               and life-cycle carbon assessment. The platform uses restricted national datasets, so it is shown
               by demonstration only.</p>
@@ -126,22 +165,10 @@
           </div>
         </article>
 
-        <article class="plat" id="urban-digitalisation">
-          <div class="media"><img src="assets/img/urban-digitalisation.svg" alt="Isometric line drawing of city blocks" loading="lazy"></div>
-          <div>
-            <h3>Urban Digitalisation Platform</h3>
-            <p>High-resolution 3D visualisation of urban infrastructure.</p>
-            <dl class="tb">
-              <div><dt>Period</dt><dd>2025–present</dd></div>
-            </dl>
-            <a class="btn" href="http://8.138.56.183:8090/webgl/examples/webgl/gzModel.html" target="_blank" rel="noopener">Open live demo ↗</a>
-          </div>
-        </article>
-
         <article class="plat" id="sand-table">
           <div class="media"><img src="assets/img/sand-table.jpg" alt="China Building Energy Sand Table showing energy use of a Beijing residential prototype under future climates" loading="lazy"></div>
           <div>
-            <h3>China Building Energy Sand Table</h3>
+            <h4>China Building Energy Sand Table</h4>
             <p>Evaluation of building energy performance under climate change.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2021–present</dd></div>
@@ -151,23 +178,15 @@
           </div>
         </article>
 
-        <article class="plat" id="planning-toolkit">
-          <div class="media"><img src="assets/img/planning-toolkit.svg" alt="Line drawing of a district heating network" loading="lazy"></div>
-          <div>
-            <h3>Urban District Energy Planning Software Toolkit</h3>
-            <p>Two computational modules for energy demand prediction and energy system optimisation.</p>
-            <dl class="tb">
-              <div><dt>Period</dt><dd>2020–2021</dd></div>
-              <div><dt>Role</dt><dd>Development Lead</dd></div>
-              <div><dt>Media</dt><dd>Video on request</dd></div>
-            </dl>
-          </div>
-        </article>
+        </section>
+
+        <section class="group" id="building" aria-labelledby="building-h">
+          <div class="group-head"><h3 id="building-h">Building scale</h3><p>An operational digital twin linking BIM, building management data and fault diagnosis.</p></div>
 
         <article class="plat" id="ucl-east">
           <div class="media empty"><svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l16 10-16 10z" fill="currentColor"/></svg><span>Video to be added</span></div>
           <div>
-            <h3>UCL East Digital Twin Platform</h3>
+            <h4>UCL East Digital Twin Platform</h4>
             <p>BIM-based digital twin integrating architectural and HVAC models, the building management system,
               fault detection and diagnosis, and natural-language querying. Applied to One Pool Street and
               Marshgate on the UCL East campus, about 50,000 m².</p>
@@ -178,6 +197,8 @@
             </dl>
           </div>
         </article>
+
+        </section>
 
         <p class="fineprint">The Shanghai Energy Map can take about 30 seconds to show its buildings.</p>
       </div>
