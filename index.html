@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261206c">
+  <link rel="stylesheet" href="assets/style.css?v=20261206d">
 </head>
 <body>
   <header class="topbar">
@@ -50,9 +50,9 @@
         </div>
 
         <div class="sheet" aria-label="Platforms at a glance">
-          <a class="tile" href="#shanghai-energy-map"><img src="assets/img/shanghai-energy-map.jpg" alt="Shanghai Energy Map with buildings coloured by heating energy use"><span>Shanghai Energy Map</span></a>
+          <a class="tile" href="#shanghai-energy-map"><img src="assets/img/shanghai-energy-map.jpg" alt="3D energy map of central Shanghai with buildings coloured by heating energy use"><span>City Building Energy Map</span></a>
           <a class="tile" href="#mps"><img src="assets/img/mps.svg" alt="Line drawing of three school buildings from different eras"><span>Modelling Platform for Schools</span></a>
-          <a class="tile" href="#sand-table"><img src="assets/img/sand-table.jpg" alt="China Building Energy Sand Table"><span>Building Energy Sand Table</span></a>
+          <a class="tile" href="#sand-table"><img src="assets/img/sand-table.jpg" alt="China Building Energy Sand Table (BEST)"><span>Building Energy Sand Table</span></a>
         </div>
 
         <div class="about">
@@ -81,9 +81,8 @@
         <div class="head">
           <h2>Research software and digital platforms</h2>
           <p>Platforms I have developed or led, from whole cities and the national school estate down to single
-            buildings. Live demos open in a new tab. The Tanjong Pagar demo runs on this site; the others run on
-            servers in China over plain HTTP, so your browser may ask before opening them, and they can be slow to
-            load from elsewhere.</p>
+            buildings. Live demos open in a new tab. Some run on servers in China and can be slow to load from
+            elsewhere; the Shanghai 3D view uses plain HTTP, so your browser may ask before opening it.</p>
         </div>
 
         <nav class="groups" aria-label="Platform groups">
@@ -96,16 +95,21 @@
           <div class="group-head"><h3 id="urban-h">Urban scale</h3><p>City and district models of energy demand, human activity, infrastructure and planning.</p></div>
 
         <article class="plat" id="shanghai-energy-map">
-          <div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="Shanghai Energy Map with buildings coloured by heating energy use intensity" loading="lazy"></div>
+          <div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="3D energy map of central Shanghai with buildings coloured by heating energy use intensity" loading="lazy"></div>
           <div>
-            <h4>Shanghai Energy Map</h4>
-            <p>Interactive visualisation and spatial analysis of city-scale building energy patterns.</p>
+            <h4>City Building Energy Map</h4>
+            <p>Interactive visualisation and spatial analysis of city-scale building energy patterns across Chinese
+              cities: simulated heating and cooling loads building by building, building types and detailed 3D city
+              models.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2022–present</dd></div>
               <div><dt>Role</dt><dd>Technical Lead, 2022–2023</dd></div>
+              <div><dt>Cities</dt><dd>Shanghai, Guangzhou, Xiamen, Fuzhou, Wuhan, Chongqing, Nanjing</dd></div>
             </dl>
-            <a class="btn" href="http://8.138.56.183:8090/webgl/examples/webgl/shanghaiHeating.html" target="_blank" rel="noopener">Open live demo ↗</a>
-            <p class="note">The 3D buildings can take about 30 seconds to appear.</p>
+            <a class="btn" href="https://www.gis2sim.com/" target="_blank" rel="noopener">Open live demo ↗</a>
+            <p class="note">Choose EN at the top right for English, then pick a city.
+              <a href="http://8.138.56.183:8090/webgl/examples/webgl/shanghaiHeating.html" target="_blank" rel="noopener">Shanghai 3D view ↗</a>;
+              its buildings can take about 30 seconds to appear.</p>
           </div>
         </article>
 
@@ -200,13 +204,17 @@
         <article class="plat" id="sand-table">
           <div class="media"><img src="assets/img/sand-table.jpg" alt="China Building Energy Sand Table showing energy use of a Beijing residential prototype under future climates" loading="lazy"></div>
           <div>
-            <h4>China Building Energy Sand Table</h4>
-            <p>Evaluation of building energy performance under climate change.</p>
+            <h4>China Building Energy Sand Table (BEST)</h4>
+            <p>Evaluation of building energy performance under climate change: simulated hourly cooling, heating and
+              electricity demand for over 40 million buildings in more than 300 Chinese cities, under present-day
+              and future climates.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2021–present</dd></div>
-              <div><dt>Role</dt><dd>Technical Lead, 2021–2023</dd></div>
+              <div><dt>Climate</dt><dd>Present day; SSP1-2.6, SSP2-4.5, SSP5-8.5</dd></div>
+              <div><dt>Role</dt><dd>Technical Lead for the building energy modelling workflow: method design, simulation integration and validation</dd></div>
             </dl>
-            <a class="btn" href="http://8.166.131.116/" target="_blank" rel="noopener">Open live demo ↗</a>
+            <a class="btn" href="https://www.gis2sim.com/BEST/" target="_blank" rel="noopener">Open live demo ↗</a>
+            <p class="note"><a href="https://www.gis2sim.com/BEST/#/about" target="_blank" rel="noopener">About the project ↗</a></p>
           </div>
         </article>
 
@@ -285,7 +293,7 @@
   </main>
 
   <footer class="footer">
-    <div class="inner"><p>© 2026 Meng Wang. Updated December 2026.</p></div>
+    <div class="inner"><p>© 2026 Meng Wang. Updated December 2026. Background map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p></div>
   </footer>
 </body>
 </html>

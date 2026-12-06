@@ -1,7 +1,7 @@
 /* VOICE work: a researcher's portfolio shown to colleagues and hiring committees
    IDEA an engineer's drawing register: each platform is a sheet with a title block
    PICTURE the first screen is a contact sheet of the platforms themselves
-   COLOUR white ground, near-black ink, blueprint blue bands, one heat orange for live demos
+   COLOUR white ground, near-black ink, blueprint blue bands (hero carries a faint street map of central Shanghai), one heat orange for live demos
    TYPE IBM Plex Sans throughout, weight contrast for display
    LAYOUT laptop: blue band, identity left and contact sheet right; phone: name, contact sheet, bio */
 
@@ -41,7 +41,7 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 .topbar nav a:hover { color: var(--on-bp); text-decoration: underline; }
 
 /* hero */
-.hero { background: var(--bp); color: var(--on-bp); padding-top: clamp(28px, 4vw, 56px); }
+.hero { background: var(--bp); background: linear-gradient(90deg, color-mix(in srgb, var(--bp) 72%, transparent), color-mix(in srgb, var(--bp) 45%, transparent) 45%, color-mix(in srgb, var(--bp) 20%, transparent)), url(img/hero-map.webp) center / cover no-repeat, var(--bp); color: var(--on-bp); padding-top: clamp(28px, 4vw, 56px); }
 .hero .inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-areas: "id sheet" "about sheet"; column-gap: clamp(32px, 4vw, 56px); align-items: start; }
 .id { grid-area: id; display: flex; align-items: center; gap: 20px; margin-bottom: 22px; }
 .id img { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 3px rgb(255 255 255 / 0.22); }
@@ -57,7 +57,7 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 .figures dd { margin: 0; font-size: 1.85rem; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
 
 .sheet { grid-area: sheet; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
-.tile { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 6px; background: #0b1530; }
+.tile { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 6px; background: #0b1530; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.22); }
 .tile:first-child { grid-column: span 2; }
 .tile img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
 .tile:hover img { transform: scale(1.03); }
@@ -119,6 +119,7 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 
 .footer { background: var(--bp); color: var(--on-bp-soft); font-size: 0.875rem; padding-block: 22px; }
 .footer p { margin: 0; }
+.footer a { color: inherit; }
 
 @media (max-width: 900px) {
   .hero .inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "id" "sheet" "about"; }
