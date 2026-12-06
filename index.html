@@ -93,7 +93,7 @@
         </nav>
 
         <section class="group" id="urban" aria-labelledby="urban-h">
-          <div class="group-head"><h3 id="urban-h">Urban scale</h3><p>City and district models of energy demand, infrastructure and planning.</p></div>
+          <div class="group-head"><h3 id="urban-h">Urban scale</h3><p>City and district models of energy demand, human activity, infrastructure and planning.</p></div>
 
         <article class="plat" id="shanghai-energy-map">
           <div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="Shanghai Energy Map with buildings coloured by heating energy use intensity" loading="lazy"></div>
@@ -110,16 +110,43 @@
         </article>
 
         <article class="plat" id="world-model-sandbox">
-          <div class="media"><video controls preload="none" playsinline poster="assets/img/tanjong-pagar.jpg" aria-label="Tanjong Pagar district model with office towers, shophouses and simulated people moving between buildings through the day"><source src="assets/video/tanjong-pagar.mp4" type="video/mp4"></video></div>
+          <div class="media empty"><svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 18l16 10-16 10z" fill="currentColor"/></svg><span>Video to be added</span></div>
           <div>
-            <h4>Urban World Model Sandbox</h4>
-            <p>Dynamic multi-system urban modelling and spatiotemporal visualisation. The model follows a district's people through the day and the electricity demand their activity drives, building by building.</p>
+            <h4>Shanghai Urban World Model Sandbox</h4>
+            <p>Dynamic multi-system urban modelling and spatiotemporal visualisation, with traffic, population, buildings and weather on one 24-hour timeline.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2026–present</dd></div>
-              <div><dt>Cases</dt><dd>Shanghai; Tanjong Pagar, Singapore</dd></div>
-              <div><dt>Media</dt><dd>Tanjong Pagar video and live demo; Shanghai video to be added</dd></div>
+              <div><dt>Media</dt><dd>Video to be added</dd></div>
             </dl>
-            <a class="btn" href="demos/tanjong-pagar/" target="_blank" rel="noopener">Open Tanjong Pagar demo ↗</a>
+          </div>
+        </article>
+
+        <article class="plat" id="shanghai-resilience">
+          <div class="media"><video controls preload="none" playsinline poster="assets/img/shanghai-resilience.jpg" aria-label="Night view of central Shanghai streets with simulated people as moving dots and a panel interviewing one of them"><source src="assets/video/shanghai-resilience.mp4" type="video/mp4"></video></div>
+          <div>
+            <h4>Shanghai Urban Resilience Simulation</h4>
+            <p>How people in central Shanghai move through a rainstorm: around 100,000 residents on real streets, crowds rerouting around flooded roads and stress spreading between people. Any individual can be followed and interviewed about their choices.</p>
+            <dl class="tb">
+              <div><dt>Period</dt><dd>2026–present</dd></div>
+              <div><dt>Part of</dt><dd>Urban World Model</dd></div>
+              <div><dt>Methods</dt><dd>Agent-based simulation in FLAME GPU 2 on a single GPU; decisions calibrated with a large language model</dd></div>
+              <div><dt>Data</dt><dd>Open research data on roads, buildings, population and rainfall</dd></div>
+              <div><dt>Media</dt><dd>Video</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="plat" id="tanjong-pagar">
+          <div class="media"><video controls preload="none" playsinline poster="assets/img/tanjong-pagar.jpg" aria-label="Tanjong Pagar district model with office towers, shophouses and simulated people moving between buildings through the day"><source src="assets/video/tanjong-pagar.mp4" type="video/mp4"></video></div>
+          <div>
+            <h4>Tanjong Pagar Urban Activity and Energy</h4>
+            <p>A simulated day in a dense business district in Singapore: where people go, which buildings they fill, and the electricity demand and rooftop solar output that follow, building by building.</p>
+            <dl class="tb">
+              <div><dt>Period</dt><dd>2026–present</dd></div>
+              <div><dt>Part of</dt><dd>Urban World Model</dd></div>
+              <div><dt>Media</dt><dd>Video and live demo</dd></div>
+            </dl>
+            <a class="btn" href="demos/tanjong-pagar/" target="_blank" rel="noopener">Open live demo ↗</a>
             <p class="note">A simulated day from 06:00 to 22:00. All figures are model outputs, not measurements.</p>
           </div>
         </article>
