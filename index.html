@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207g">
+  <link rel="stylesheet" href="assets/style.css?v=20261207h">
 </head>
 <body>
   <header class="topbar">
@@ -95,37 +95,39 @@
         <section class="group" id="urban" aria-labelledby="urban-h">
           <div class="group-head"><h3 id="urban-h">Urban scale</h3><p>City and district models of energy demand, human activity, infrastructure and planning.</p></div>
 
-        <article class="plat wide" id="shanghai-energy-map">
+        <article class="plat wide cem" id="shanghai-energy-map">
           <div class="mt" role="group" aria-label="Platform views">
-            <input type="radio" name="cem-view" id="cem-map" checked>
+            <input type="radio" name="cem-view" id="cem-home" checked>
+            <input type="radio" name="cem-view" id="cem-map">
             <input type="radio" name="cem-view" id="cem-3d">
             <input type="radio" name="cem-view" id="cem-best">
-            <div class="mt-bar"><label for="cem-map">Energy map</label><label for="cem-3d">3D city model</label><label for="cem-best">BEST database</label></div>
+            <div class="mt-bar"><label for="cem-home">Overview</label><label for="cem-map">Energy map</label><label for="cem-3d">3D city model</label><label for="cem-best">BEST database</label></div>
             <div class="mt-panels">
+              <div class="pn"><div class="media"><img src="assets/img/gis2sim-home.jpg" alt="Platform home page: a map of China with the provinces that have building models and energy simulations highlighted, and a catalogue of results by city" loading="lazy"></div><p class="cap">Platform home: cities with 3D building models and energy simulations.</p></div>
               <div class="pn"><div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="3D energy map of central Shanghai with buildings coloured by heating energy use intensity" loading="lazy"></div><p class="cap">Simulated heating energy use of each building in central Shanghai.</p></div>
               <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/urban-digitalisation.jpg" aria-label="Building blocks extruded over aerial imagery, followed by close views of a textured 3D city model"><source src="assets/video/urban-digitalisation.mp4" type="video/mp4"></video></div><p class="cap">From building blocks over aerial imagery to a textured 3D city model.</p></div>
               <div class="pn"><div class="media"><img src="assets/img/sand-table.jpg" alt="BEST web interface showing annual and monthly energy use of a Beijing residential prototype under present and future climates" loading="lazy"></div><p class="cap">BEST: energy use of one building type in Beijing, now and under future climates.</p></div>
             </div>
-          </div>
-          <div>
-            <span id="urban-digitalisation"></span><span id="sand-table"></span>
-            <h4>City Building Energy Map</h4>
-            <p>Interactive maps of building energy use across Chinese cities: simulated heating and cooling loads
-              building by building, building types, and high-resolution 3D city models.</p>
-            <p>Behind the map sits the China Building Energy Sand Table (BEST), a database of simulated hourly
-              cooling, heating and electricity demand for over 40 million buildings in more than 300 Chinese cities,
-              under present-day and future climates.</p>
-            <dl class="tb">
-              <div><dt>Period</dt><dd>2021–present</dd></div>
-              <div><dt>Role</dt><dd>Technical Lead; energy modelling workflow for BEST</dd></div>
-              <div><dt>Map cities</dt><dd>Mainly large cities in central and southern China, with more being added</dd></div>
-              <div><dt>Climate</dt><dd>Present day; SSP1-2.6, SSP2-4.5, SSP5-8.5</dd></div>
-            </dl>
             <div class="btns">
               <a class="btn" href="https://www.gis2sim.com/" target="_blank" rel="noopener">Open energy map ↗</a>
               <a class="btn alt" href="https://www.gis2sim.com/#/city/guangzhou/model" target="_blank" rel="noopener">Open 3D city model ↗</a>
               <a class="btn alt" href="https://www.gis2sim.com/BEST/" target="_blank" rel="noopener">Open BEST ↗</a>
             </div>
+          </div>
+          <div>
+            <span id="urban-digitalisation"></span><span id="sand-table"></span>
+            <h4>City Building Energy Map</h4>
+            <p>Interactive maps of building energy use across Chinese cities: heating and cooling loads building
+              by building, building types and 3D city models.</p>
+            <p>Behind the map sits the China Building Energy Sand Table (BEST): simulated hourly cooling, heating
+              and electricity demand for over 40 million buildings in more than 300 Chinese cities, now and under
+              future climates.</p>
+            <dl class="tb">
+              <div><dt>Period</dt><dd>2021–present</dd></div>
+              <div><dt>Climate</dt><dd>Present day; SSP1-2.6, SSP2-4.5, SSP5-8.5</dd></div>
+              <div><dt>Role</dt><dd>Technical Lead; energy modelling workflow for BEST</dd></div>
+              <div><dt>Map cities</dt><dd>Mainly large cities in central and southern China, with more being added</dd></div>
+            </dl>
             <p class="note">Choose EN at the top for English. City 3D models take about 30 seconds to load.</p>
           </div>
         </article>
