@@ -124,10 +124,10 @@ body:has(.lightbox[open]) { overflow: hidden; }
 /* Two-column cards: both columns share top and bottom edges; the text sits at the top,
    the table (and any buttons) at the bottom, level with the end of the figure column */
 .plat.wide, .plat:only-of-type { align-items: stretch; }
-.plat > div:last-child > h4 ~ p:last-of-type { padding-bottom: 18px; }
+.plat > div:last-child > h4 ~ p:last-of-type { padding-bottom: 12px; }
 .plat > div:last-child > .tb { margin: auto 0 0; }
 .plat > div:last-child > .btns { gap: 8px; padding-top: 16px; }
-.plat.tabbed .btn { padding: 0 12px; gap: 8px; font-size: 0.9rem; }
+.plat .btns .btn { padding: 0 12px; gap: 8px; font-size: 0.9rem; }
 .plat h4 { font-size: 1.25rem; font-weight: 600; margin-bottom: 10px; }
 .plat p { margin: 0; }
 .plat h4 ~ p + p:not(.note) { margin-top: 10px; }
@@ -193,7 +193,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .tile span { left: 14px; bottom: 10px; font-size: 0.92rem; }
   .tile:not(:first-child) span { left: 10px; bottom: 8px; max-width: calc(100% - 20px); font-size: 0.76rem; }
   .plat > div:last-child > .btns { gap: 8px; padding-top: 12px; }
-  .plat.tabbed .btn { min-height: 40px; padding: 0 11px; gap: 6px; font-size: 0.84rem; }
+  .plat .btns .btn { min-height: 40px; padding: 0 11px; gap: 6px; font-size: 0.84rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
