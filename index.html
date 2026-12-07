@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207f">
+  <link rel="stylesheet" href="assets/style.css?v=20261207g">
 </head>
 <body>
   <header class="topbar">
@@ -99,26 +99,32 @@
           <div class="mt" role="group" aria-label="Platform views">
             <input type="radio" name="cem-view" id="cem-map" checked>
             <input type="radio" name="cem-view" id="cem-3d">
-            <div class="mt-bar"><label for="cem-map">Energy map</label><label for="cem-3d">3D city model</label></div>
+            <input type="radio" name="cem-view" id="cem-best">
+            <div class="mt-bar"><label for="cem-map">Energy map</label><label for="cem-3d">3D city model</label><label for="cem-best">BEST database</label></div>
             <div class="mt-panels">
               <div class="pn"><div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="3D energy map of central Shanghai with buildings coloured by heating energy use intensity" loading="lazy"></div><p class="cap">Simulated heating energy use of each building in central Shanghai.</p></div>
               <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/urban-digitalisation.jpg" aria-label="Building blocks extruded over aerial imagery, followed by close views of a textured 3D city model"><source src="assets/video/urban-digitalisation.mp4" type="video/mp4"></video></div><p class="cap">From building blocks over aerial imagery to a textured 3D city model.</p></div>
+              <div class="pn"><div class="media"><img src="assets/img/sand-table.jpg" alt="BEST web interface showing annual and monthly energy use of a Beijing residential prototype under present and future climates" loading="lazy"></div><p class="cap">BEST: energy use of one building type in Beijing, now and under future climates.</p></div>
             </div>
           </div>
           <div>
-            <span id="urban-digitalisation"></span>
+            <span id="urban-digitalisation"></span><span id="sand-table"></span>
             <h4>City Building Energy Map</h4>
-            <p>Interactive visualisation and spatial analysis of city-scale building energy patterns across Chinese
-              cities: simulated heating and cooling loads building by building, building types, and high-resolution
-              3D city models of urban infrastructure.</p>
+            <p>Interactive maps of building energy use across Chinese cities: simulated heating and cooling loads
+              building by building, building types, and high-resolution 3D city models.</p>
+            <p>Behind the map sits the China Building Energy Sand Table (BEST), a database of simulated hourly
+              cooling, heating and electricity demand for over 40 million buildings in more than 300 Chinese cities,
+              under present-day and future climates.</p>
             <dl class="tb">
-              <div><dt>Period</dt><dd>2022–present</dd></div>
-              <div><dt>Role</dt><dd>Technical Lead</dd></div>
-              <div><dt>Cities</dt><dd>Mainly large cities in central and southern China, with more being added</dd></div>
+              <div><dt>Period</dt><dd>2021–present</dd></div>
+              <div><dt>Role</dt><dd>Technical Lead; energy modelling workflow for BEST</dd></div>
+              <div><dt>Map cities</dt><dd>Mainly large cities in central and southern China, with more being added</dd></div>
+              <div><dt>Climate</dt><dd>Present day; SSP1-2.6, SSP2-4.5, SSP5-8.5</dd></div>
             </dl>
             <div class="btns">
               <a class="btn" href="https://www.gis2sim.com/" target="_blank" rel="noopener">Open energy map ↗</a>
               <a class="btn alt" href="https://www.gis2sim.com/#/city/guangzhou/model" target="_blank" rel="noopener">Open 3D city model ↗</a>
+              <a class="btn alt" href="https://www.gis2sim.com/BEST/" target="_blank" rel="noopener">Open BEST ↗</a>
             </div>
             <p class="note">Choose EN at the top for English. City 3D models take about 30 seconds to load.</p>
           </div>
@@ -182,9 +188,9 @@
         </section>
 
         <section class="group" id="stock" aria-labelledby="stock-h">
-          <div class="group-head"><h3 id="stock-h">Building-stock scale</h3><p>Models of whole national building stocks, from schools in England to buildings across China under future climates.</p></div>
+          <div class="group-head"><h3 id="stock-h">Building-stock scale</h3><p>Models of whole national building stocks: schools across England here, and buildings across China in BEST, behind the <a href="#shanghai-energy-map">City Building Energy Map</a>.</p></div>
 
-        <article class="plat" id="mps">
+        <article class="plat wide" id="mps">
           <div class="mt" role="group" aria-label="MPS figures">
             <input type="radio" name="mps-fig" id="mps-outdoor" checked>
             <input type="radio" name="mps-fig" id="mps-site">
@@ -214,23 +220,6 @@
             </dl>
             <p class="note">Figures show model inputs and outputs; click a figure to enlarge it. The school datasets behind them are restricted and not shared.
               In development: flood exposure of school sites and bus access for pupils.</p>
-          </div>
-        </article>
-
-        <article class="plat" id="sand-table">
-          <div class="media"><img src="assets/img/sand-table.jpg" alt="China Building Energy Sand Table showing energy use of a Beijing residential prototype under future climates" loading="lazy"></div>
-          <div>
-            <h4>China Building Energy Sand Table (BEST)</h4>
-            <p>Evaluation of building energy performance under climate change: simulated hourly cooling, heating and
-              electricity demand for over 40 million buildings in more than 300 Chinese cities, under present-day
-              and future climates.</p>
-            <dl class="tb">
-              <div><dt>Period</dt><dd>2021–present</dd></div>
-              <div><dt>Climate</dt><dd>Present day; SSP1-2.6, SSP2-4.5, SSP5-8.5</dd></div>
-              <div><dt>Role</dt><dd>Technical Lead for the building energy modelling workflow: method design, simulation integration and validation</dd></div>
-            </dl>
-            <a class="btn" href="https://www.gis2sim.com/BEST/" target="_blank" rel="noopener">Open live demo ↗</a>
-            <p class="note"><a href="https://www.gis2sim.com/BEST/#/about" target="_blank" rel="noopener">About the project ↗</a></p>
           </div>
         </article>
 
