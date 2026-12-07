@@ -31,7 +31,8 @@ img, video { max-width: 100%; display: block; }
 a { color: var(--link); text-underline-offset: 3px; }
 h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 
-.inner { max-width: 1240px; margin: 0 auto; padding-left: max(5vw, 16px); padding-right: max(5vw, 16px); }
+/* Content column: 1200px on wide screens; side margins grow with the screen up to 64px, so content never shrinks */
+.inner { --pad: clamp(16px, 5vw, 64px); max-width: calc(1200px + 2 * var(--pad)); margin: 0 auto; padding-left: var(--pad); padding-right: var(--pad); }
 .band { padding-block: clamp(36px, 5vw, 72px); }
 
 /* top bar */
