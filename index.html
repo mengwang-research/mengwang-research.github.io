@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207h">
+  <link rel="stylesheet" href="assets/style.css?v=20261207i">
 </head>
 <body>
   <header class="topbar">
@@ -52,8 +52,8 @@
 
         <div class="sheet" aria-label="Platforms at a glance">
           <a class="tile" href="#shanghai-energy-map"><img src="assets/img/tile-gis2sim.jpg" alt="Building energy map of central Shanghai blending into a textured 3D city model of Guangzhou"><span>City Building Energy Map</span></a>
-          <a class="tile" href="#shanghai-resilience"><img src="assets/img/tile-resilience.jpg" alt="Night view of central Shanghai with simulated residents moving along glowing streets"><span>Urban Resilience Simulation</span></a>
-          <a class="tile" href="#world-model-sandbox"><img src="assets/img/tile-sandbox.jpg" alt="3D model of a Shanghai district with buildings, roads and rivers on a dark map"><span>Urban World Model Sandbox</span></a>
+          <a class="tile" href="#urban-world-model"><img src="assets/img/tile-resilience.jpg" alt="Night view of central Shanghai with simulated residents moving along glowing streets"><span>World Model · Shanghai rainstorm</span></a>
+          <a class="tile" href="#urban-world-model"><img src="assets/img/tile-sandbox.jpg" alt="3D model of a Shanghai district with buildings, roads and rivers on a dark map"><span>World Model · Shanghai sandbox</span></a>
         </div>
 
         <div class="about">
@@ -81,9 +81,9 @@
       <div class="inner">
         <div class="head">
           <h2>Research software and digital platforms</h2>
-          <p>Platforms I have developed or led, from whole cities and the national school estate down to single
-            buildings. Live demos open in a new tab. Some run on servers in China and can be slow to load from
-            elsewhere; the Shanghai 3D view uses plain HTTP, so your browser may ask before opening it.</p>
+          <p>Platforms I have developed or led, at three scales: cities and districts, national building stocks, and
+            single buildings. The tabs on each card switch between maps, models and videos; the buttons open the live
+            platforms in a new tab. Platforms hosted in China can be slow to load from elsewhere.</p>
         </div>
 
         <nav class="groups" aria-label="Platform groups">
@@ -95,7 +95,7 @@
         <section class="group" id="urban" aria-labelledby="urban-h">
           <div class="group-head"><h3 id="urban-h">Urban scale</h3><p>City and district models of energy demand, human activity, infrastructure and planning.</p></div>
 
-        <article class="plat wide cem" id="shanghai-energy-map">
+        <article class="plat wide tabbed" id="shanghai-energy-map">
           <div class="mt" role="group" aria-label="Platform views">
             <input type="radio" name="cem-view" id="cem-home" checked>
             <input type="radio" name="cem-view" id="cem-map">
@@ -117,64 +117,51 @@
           <div>
             <span id="urban-digitalisation"></span><span id="sand-table"></span>
             <h4>City Building Energy Map</h4>
-            <p>Interactive maps of building energy use across Chinese cities: heating and cooling loads building
-              by building, building types and 3D city models.</p>
-            <p>Behind the map sits the China Building Energy Sand Table (BEST): simulated hourly cooling, heating
-              and electricity demand for over 40 million buildings in more than 300 Chinese cities, now and under
-              future climates.</p>
+            <p>Building energy use across Chinese cities on interactive maps and 3D city models, building by
+              building. Behind the map sits BEST, the China Building Energy Sand Table: simulated hourly demand for
+              over 40 million buildings in more than 300 cities, now and under future climates.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2021–present</dd></div>
-              <div><dt>Climate</dt><dd>Present day; SSP1-2.6, SSP2-4.5, SSP5-8.5</dd></div>
-              <div><dt>Role</dt><dd>Technical Lead; energy modelling workflow for BEST</dd></div>
-              <div><dt>Map cities</dt><dd>Mainly large cities in central and southern China, with more being added</dd></div>
+              <div><dt>Climate</dt><dd>Present day; three SSP scenarios</dd></div>
+              <div><dt>Role</dt><dd>Technical Lead; BEST modelling workflow</dd></div>
+              <div><dt>Map cities</dt><dd>Mainly central and southern China; more being added</dd></div>
             </dl>
             <p class="note">Choose EN at the top for English. City 3D models take about 30 seconds to load.</p>
           </div>
         </article>
 
-        <article class="plat" id="world-model-sandbox">
-          <div class="media"><video controls preload="none" playsinline poster="assets/img/world-model-sandbox.jpg" aria-label="Shanghai sandbox dashboard: a district map with pedestrian heat and buildings, layer controls, activity and weather panels and a 24-hour timeline"><source src="assets/video/world-model-sandbox.mp4" type="video/mp4"></video></div>
+        <article class="plat wide tabbed" id="urban-world-model">
+          <div class="mt" role="group" aria-label="World model views">
+            <input type="radio" name="wm-view" id="wm-sandbox" checked>
+            <input type="radio" name="wm-view" id="wm-rain">
+            <input type="radio" name="wm-view" id="wm-tp">
+            <div class="mt-bar"><label for="wm-sandbox">Shanghai sandbox</label><label for="wm-rain">Shanghai rainstorm</label><label for="wm-tp">Tanjong Pagar, Singapore</label></div>
+            <div class="mt-panels">
+              <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/world-model-sandbox.jpg" aria-label="Shanghai sandbox dashboard: a district map with pedestrian heat and buildings, layer controls, activity and weather panels and a 24-hour timeline"><source src="assets/video/world-model-sandbox.mp4" type="video/mp4"></video></div><p class="cap">Traffic, population, buildings and weather on one 24-hour timeline.</p></div>
+              <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/shanghai-resilience.jpg" aria-label="Night view of central Shanghai streets with simulated people as moving dots and a panel interviewing one of them"><source src="assets/video/shanghai-resilience.mp4" type="video/mp4"></video></div><p class="cap">About 100,000 residents in a rainstorm; any one can be followed and asked about their choices.</p></div>
+              <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/tanjong-pagar.jpg" aria-label="Tanjong Pagar district model with office towers, shophouses and simulated people moving between buildings through the day"><source src="assets/video/tanjong-pagar.mp4" type="video/mp4"></video></div><p class="cap">A simulated working day, 06:00 to 22:00, building by building.</p></div>
+            </div>
+            <div class="btns">
+              <a class="btn" href="demos/tanjong-pagar/" target="_blank" rel="noopener">Open Tanjong Pagar demo ↗</a>
+            </div>
+          </div>
           <div>
-            <h4>Shanghai Urban World Model Sandbox</h4>
-            <p>Dynamic multi-system urban modelling and spatiotemporal visualisation, with traffic, population, buildings and weather on one 24-hour timeline.</p>
+            <span id="world-model-sandbox"></span><span id="shanghai-resilience"></span><span id="tanjong-pagar"></span>
+            <h4>Urban World Model</h4>
+            <p>City models that run through time, with people, traffic, buildings, energy and weather on one clock.</p>
+            <p><strong>Shanghai:</strong> a city sandbox, and a rainstorm in which simulated residents reroute around
+              flooded roads and stress spreads between people.</p>
+            <p><strong>Tanjong Pagar, Singapore:</strong> where people go in a business district, and the electricity
+              demand and rooftop solar output that follow.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2026–present</dd></div>
-              <div><dt>Media</dt><dd>Video</dd></div>
+              <div><dt>Methods</dt><dd>Agent-based simulation; in Shanghai, FLAME GPU 2 with choices calibrated by a large language model</dd></div>
             </dl>
+            <p class="note">All figures are model outputs, not measurements.</p>
           </div>
         </article>
 
-        <article class="plat" id="shanghai-resilience">
-          <div class="media"><video controls preload="none" playsinline poster="assets/img/shanghai-resilience.jpg" aria-label="Night view of central Shanghai streets with simulated people as moving dots and a panel interviewing one of them"><source src="assets/video/shanghai-resilience.mp4" type="video/mp4"></video></div>
-          <div>
-            <h4>Shanghai Urban Resilience Simulation</h4>
-            <p>How people in central Shanghai move through a rainstorm: around 100,000 residents on real streets, crowds rerouting around flooded roads and stress spreading between people. Any individual can be followed and interviewed about their choices.</p>
-            <dl class="tb">
-              <div><dt>Period</dt><dd>2026–present</dd></div>
-              <div><dt>Part of</dt><dd>Urban World Model</dd></div>
-              <div><dt>Methods</dt><dd>Agent-based simulation in FLAME GPU 2 on a single GPU; decisions calibrated with a large language model</dd></div>
-              <div><dt>Data</dt><dd>Open research data on roads, buildings, population and rainfall</dd></div>
-              <div><dt>Media</dt><dd>Video</dd></div>
-            </dl>
-          </div>
-        </article>
-
-        <article class="plat" id="tanjong-pagar">
-          <div class="media"><video controls preload="none" playsinline poster="assets/img/tanjong-pagar.jpg" aria-label="Tanjong Pagar district model with office towers, shophouses and simulated people moving between buildings through the day"><source src="assets/video/tanjong-pagar.mp4" type="video/mp4"></video></div>
-          <div>
-            <h4>Tanjong Pagar Urban Activity and Energy</h4>
-            <p>A simulated day in a dense business district in Singapore: where people go, which buildings they fill, and the electricity demand and rooftop solar output that follow, building by building.</p>
-            <dl class="tb">
-              <div><dt>Period</dt><dd>2026–present</dd></div>
-              <div><dt>Part of</dt><dd>Urban World Model</dd></div>
-              <div><dt>Media</dt><dd>Video and live demo</dd></div>
-            </dl>
-            <a class="btn" href="demos/tanjong-pagar/" target="_blank" rel="noopener">Open live demo ↗</a>
-            <p class="note">A simulated day from 06:00 to 22:00. All figures are model outputs, not measurements.</p>
-          </div>
-        </article>
-
-        <article class="plat" id="planning-toolkit">
+        <article class="plat wide compact" id="planning-toolkit">
           <div class="media"><img src="assets/img/planning-toolkit.svg" alt="Line drawing of a district heating network" loading="lazy"></div>
           <div>
             <h4>Urban District Energy Planning Software Toolkit</h4>

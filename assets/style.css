@@ -109,12 +109,13 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 .plat.wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 18px 32px; align-items: start; }
 .btns { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn.alt { background: transparent; color: var(--link); box-shadow: inset 0 0 0 1.5px var(--link); }
-/* City Building Energy Map card: buttons under the preview, both columns end on the same line */
-.plat.cem { align-items: stretch; }
-.plat.cem > .mt { display: flex; flex-direction: column; }
-.plat.cem > .mt > .btns { margin-top: auto; padding-top: 16px; }
-.plat.cem .btn { padding: 0 14px; gap: 8px; font-size: 0.94rem; }
-.plat.cem > div:last-child > .note { margin-top: auto; padding-top: 12px; }
+/* Tabbed wide cards: buttons under the preview, both columns end on the same line */
+.plat.tabbed { align-items: stretch; }
+.plat.tabbed > .mt { display: flex; flex-direction: column; }
+.plat.tabbed > .mt > .btns { margin-top: auto; padding-top: 16px; }
+.plat.tabbed .btn { padding: 0 14px; gap: 8px; font-size: 0.94rem; }
+.plat.tabbed > div:last-child > .note { margin-top: auto; padding-top: 12px; }
+.plat.wide.compact { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; }
 .plat h4 { font-size: 1.25rem; font-weight: 600; margin-bottom: 10px; }
 .plat p { margin: 0; }
 .plat h4 ~ p + p:not(.note) { margin-top: 10px; }
@@ -153,7 +154,7 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 .footer a { color: inherit; }
 
 @media (max-width: 900px) {
-  .plat.wide { grid-template-columns: minmax(0, 1fr); }
+  .plat.wide, .plat.wide.compact { grid-template-columns: minmax(0, 1fr); }
   :root { --hero-fade: linear-gradient(color-mix(in srgb, var(--hero-bg) 74%, transparent), color-mix(in srgb, var(--hero-bg) 74%, transparent)); }
   .hero .inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "id" "sheet" "about"; }
   .sheet { margin-bottom: 26px; }
@@ -177,8 +178,8 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
   .tile::before { height: 66%; }
   .tile span { left: 14px; bottom: 10px; font-size: 0.92rem; }
   .tile:not(:first-child) span { left: 10px; bottom: 8px; max-width: calc(100% - 20px); font-size: 0.76rem; }
-  .plat.cem > .mt > .btns { gap: 8px; padding-top: 12px; }
-  .plat.cem .btn { min-height: 40px; padding: 0 11px; gap: 6px; font-size: 0.84rem; }
+  .plat.tabbed > .mt > .btns { gap: 8px; padding-top: 12px; }
+  .plat.tabbed .btn { min-height: 40px; padding: 0 11px; gap: 6px; font-size: 0.84rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
