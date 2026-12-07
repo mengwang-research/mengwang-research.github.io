@@ -119,6 +119,8 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 .plat h4 { font-size: 1.25rem; font-weight: 600; margin-bottom: 10px; }
 .plat p { margin: 0; }
 .plat h4 ~ p + p:not(.note) { margin-top: 10px; }
+/* Divider between consecutive cards in one scale group (lighter than the group rule) */
+.plat.wide + .plat.wide { border-top: 1px solid color-mix(in srgb, var(--muted) 40%, transparent); padding-top: clamp(28px, 3vw, 40px); }
 
 .tb { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 18px 0 20px; }
 .tb div { background: var(--bg); padding: 8px 12px; }
