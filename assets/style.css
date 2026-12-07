@@ -121,13 +121,14 @@ body:has(.lightbox[open]) { overflow: hidden; }
 .plat.wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 18px 32px; align-items: start; }
 .btns { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn.alt { background: transparent; color: var(--link); box-shadow: inset 0 0 0 1.5px var(--link); }
-/* Tabbed wide cards: buttons under the preview, both columns end on the same line */
-.plat.tabbed { align-items: stretch; }
-.plat.tabbed > .mt { display: flex; flex-direction: column; }
-.plat.tabbed > .mt > .btns { margin-top: auto; padding-top: 16px; }
-.plat.tabbed .btn { padding: 0 14px; gap: 8px; font-size: 0.94rem; }
-.plat.tabbed > div:last-child > .note { margin-top: auto; padding-top: 12px; }
-.plat.wide.compact { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; }
+/* Two-column cards: both columns share top and bottom edges; the text sits at the top,
+   the table (and any buttons) at the bottom, level with the end of the figure column */
+.plat.wide, .plat.wide.compact, .plat:only-of-type { align-items: stretch; }
+.plat > div:last-child > h4 ~ p:last-of-type { padding-bottom: 18px; }
+.plat > div:last-child > .tb { margin: auto 0 0; }
+.plat > div:last-child > .btns { gap: 8px; padding-top: 16px; }
+.plat.tabbed .btn { padding: 0 12px; gap: 8px; font-size: 0.9rem; }
+.plat.wide.compact { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
 .plat h4 { font-size: 1.25rem; font-weight: 600; margin-bottom: 10px; }
 .plat p { margin: 0; }
 .plat h4 ~ p + p:not(.note) { margin-top: 10px; }
@@ -192,7 +193,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .tile::before { height: 66%; }
   .tile span { left: 14px; bottom: 10px; font-size: 0.92rem; }
   .tile:not(:first-child) span { left: 10px; bottom: 8px; max-width: calc(100% - 20px); font-size: 0.76rem; }
-  .plat.tabbed > .mt > .btns { gap: 8px; padding-top: 12px; }
+  .plat > div:last-child > .btns { gap: 8px; padding-top: 12px; }
   .plat.tabbed .btn { min-height: 40px; padding: 0 11px; gap: 6px; font-size: 0.84rem; }
 }
 @media (prefers-reduced-motion: reduce) {
