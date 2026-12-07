@@ -169,7 +169,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
 
 /* Cards scale with their group. --u is 1px at the full 1200 px layout and shrinks in proportion below it, so
    the text column (type, spacing, table, buttons), the column gap and the group intros scale with the figure
-   column and both columns stay level at any two-column width. Below 1172 px (type under 14.5 px) cards stack. */
+   column and both columns end level with the figure at any two-column width. Below 1172 px cards stack. */
 .group { container-type: inline-size; --u: min(1px, 100cqi / 1200); }
 @media (min-width: 1172px) {
   .plat.wide, .plat:only-of-type { column-gap: calc(32 * var(--u)); }
@@ -180,8 +180,10 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .plat .tb div { padding: calc(8 * var(--u)) calc(12 * var(--u)); }
   .plat .tb dt { font-size: calc(13 * var(--u)); }
   .plat .tb dd { font-size: calc(15.2 * var(--u)); }
-  .plat > div:last-child > .btns { gap: calc(8 * var(--u)); padding-top: calc(16 * var(--u)); }
-  .plat .btns .btn { min-height: calc(44 * var(--u)); padding: 0 calc(12 * var(--u)); gap: calc(8 * var(--u)); font-size: calc(14.4 * var(--u)); }
+  /* the text column ends level with the figure; the caption (one line: 8px + 0.84rem x 1.6) hangs below */
+  .plat:has(.cap) > div:last-child { padding-bottom: calc(8px + 1.344rem); }
+  .plat > div:last-child > .btns { gap: calc(8 * var(--u)); padding-top: calc(12 * var(--u)); }
+  .plat .btns .btn { min-height: calc(40 * var(--u)); padding: 0 calc(12 * var(--u)); gap: calc(8 * var(--u)); font-size: calc(14.4 * var(--u)); }
   .group-head { column-gap: calc(20 * var(--u)); }
   .group-head h3 { font-size: calc(21.6 * var(--u)); }
   .group-head p { font-size: calc(16.5 * var(--u)); }

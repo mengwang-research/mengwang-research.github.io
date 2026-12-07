@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207s">
+  <link rel="stylesheet" href="assets/style.css?v=20261207t">
 </head>
 <body>
   <header class="topbar">
@@ -81,7 +81,7 @@
       <div class="inner">
         <div class="head">
           <h2>Research software and digital platforms</h2>
-          <p>Platforms I have developed or led, at three scales: cities and districts, national building stocks, and
+          <p>I have developed or led the platforms below, at three scales: cities and districts, national building stocks, and
             single assets such as buildings and infrastructure. The tabs on each card switch between maps, models and videos; the buttons open the live
             platforms in a new tab.</p>
         </div>
@@ -149,8 +149,7 @@
             <dl class="tb">
               <div><dt>Period</dt><dd>2026–present</dd></div>
               <div><dt>Role</dt><dd>Architecture; Technical Lead of a student team</dd></div>
-              <div><dt>Methods</dt><dd>Agent-based simulation, district to city level</dd></div>
-              <div><dt>Agents</dt><dd>LLM-driven, individual or group trajectories</dd></div>
+              <div><dt>Methods</dt><dd>LLM-driven agent-based simulation, district to city level</dd></div>
             </dl>
             <div class="btns">
               <a class="btn" href="demos/tanjong-pagar/" target="_blank" rel="noopener">Open Tanjong Pagar demo ↗</a>
@@ -367,16 +366,22 @@
       });
       dlg.addEventListener("close", () => img.removeAttribute("src"));
     })();
-    /* Safety net for the scaled cards: if a browser's text metrics leave the text column ending below the
-       figure column, shrink that column by up to 6% until the two end level. */
+    /* Each text column ends level with the bottom of the figure beside it (the caption hangs below). The column's
+       bottom padding is set to the visible caption's height; if a browser's text metrics still leave the column
+       too long, its type shrinks by up to 6% until it fits. */
     (() => {
       const wide = matchMedia("(min-width: 1172px)");
       const cards = [...document.querySelectorAll("article.plat")].filter((c) => c.children.length === 2);
       const fit = (c) => {
         const L = c.firstElementChild, R = c.lastElementChild;
         R.style.removeProperty("--u");
+        R.style.removeProperty("padding-bottom");
         if (!wide.matches) return;
-        const over = () => R.lastElementChild.getBoundingClientRect().bottom - L.lastElementChild.getBoundingClientRect().bottom > 1;
+        const media = L.matches(".media") ? L : [...L.querySelectorAll(".media")].find((m) => m.offsetHeight);
+        if (!media) return;
+        const fig = () => media.getBoundingClientRect().bottom;
+        R.style.paddingBottom = Math.max(0, L.lastElementChild.getBoundingClientRect().bottom - fig()) + "px";
+        const over = () => R.lastElementChild.getBoundingClientRect().bottom - fig() > 1;
         for (let k = 1; k <= 6 && over(); k++) R.style.setProperty("--u", `calc(min(1px, 100cqi / 1200) * ${1 - k / 100})`);
       };
       const fitAll = () => cards.forEach(fit);
