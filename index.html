@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207o">
+  <link rel="stylesheet" href="assets/style.css?v=20261207p">
 </head>
 <body>
   <header class="topbar">
@@ -151,6 +151,7 @@
               demand and rooftop solar output that follow.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2026–present</dd></div>
+              <div><dt>Role</dt><dd>Architecture; Technical Lead of a student team</dd></div>
               <div><dt>Methods</dt><dd>Agent-based simulation, district to city level</dd></div>
               <div><dt>Agents</dt><dd>LLM-driven, individual or group trajectories</dd></div>
             </dl>
@@ -160,15 +161,25 @@
           </div>
         </article>
 
-        <article class="plat wide compact" id="planning-toolkit">
-          <div class="media"><img src="assets/img/planning-toolkit.svg" alt="Line drawing of a district heating network" loading="lazy"></div>
+        <article class="plat wide tabbed" id="planning-toolkit">
+          <div class="mt" role="group" aria-label="Toolkit videos">
+            <input type="radio" name="tk-view" id="tk-demand" checked>
+            <input type="radio" name="tk-view" id="tk-match">
+            <div class="mt-bar"><label for="tk-demand">Demand prediction</label><label for="tk-match">Supply–demand matching</label></div>
+            <div class="mt-panels">
+              <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/toolkit-demand.jpg" aria-label="Screen recording of the demand prediction module: choosing a climate zone, land use and planning indicators, then hourly load curves for one plot and for a batch of plots"><source src="assets/video/toolkit-demand.mp4" type="video/mp4"></video></div><p class="cap">Hourly loads for one plot, then for a batch of plots read from a spreadsheet.</p></div>
+              <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/toolkit-matching.jpg" aria-label="Screen recording of the supply–demand matching module: importing loads and settings, running the optimisation, then the hourly output of each technology"><source src="assets/video/toolkit-matching.mp4" type="video/mp4"></video></div><p class="cap">Loads, renewable limits and tariffs in; each technology's capacity and hourly output out.</p></div>
+            </div>
+          </div>
           <div>
             <h4>Urban District Energy Planning Software Toolkit</h4>
-            <p>Two computational modules for energy demand prediction and energy system optimisation.</p>
+            <p>Two modules that take a new urban district from planning indicators to an energy supply design.</p>
+            <p><strong>Demand prediction:</strong> a year of hourly cooling, heating, electricity and gas loads for each plot, from its land use and five planning indicators; 24 reference cities in 5 climate zones.</p>
+            <p><strong>Supply–demand matching:</strong> sizes up to 13 energy conversion technologies against those loads and gives each one's hourly output over the year.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2020–2021</dd></div>
               <div><dt>Role</dt><dd>Development Lead</dd></div>
-              <div><dt>Media</dt><dd>Video on request</dd></div>
+              <div><dt>Programme</dt><dd>National Key R&amp;D Program of China</dd></div>
             </dl>
           </div>
         </article>
@@ -223,8 +234,9 @@
               Marshgate on the UCL East campus, about 50,000 m².</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2023–present</dd></div>
-              <div><dt>Media</dt><dd><a href="#contact">Video on request</a></dd></div>
+              <div><dt>Role</dt><dd>HVAC system and knowledge graph back end; BIM input data cleaning</dd></div>
               <div><dt>Programme</dt><dd>DigiBUILD, Horizon Europe</dd></div>
+              <div><dt>Media</dt><dd><a href="#contact">Video on request</a></dd></div>
             </dl>
           </div>
         </article>
@@ -238,8 +250,8 @@
       <div class="inner">
         <div class="head">
           <h2>Selected publications</h2>
-          <p>Recent papers on urban building energy modelling, BIM-to-energy-model workflows and resilience
-            assessment.</p>
+          <p>Papers on city-scale energy modelling, LLM-driven modelling workflows, integrated
+            energy systems and BIM-to-energy-model methods.</p>
         </div>
         <ol class="pubs">
           <li>
@@ -248,19 +260,39 @@
             <span class="ve"><em>Nature Reviews Electrical Engineering</em>, 2026</span>
           </li>
           <li>
-            <span class="pt">Automated and scalable BIM2BEM framework with zoning-based model simplification leveraging knowledge graph integration</span>
+            <a class="pt" href="https://doi.org/10.1016/j.scs.2025.106941">Projecting city-scale energy performance under future weather scenarios through UBEM incorporating archetypes</a>
+            <span class="au">Zhou J, Chen J, <b>Wang M</b> (corresponding author), et al.</span>
+            <span class="ve"><em>Sustainable Cities and Society</em> 134 (2025) 106941</span>
+          </li>
+          <li>
+            <a class="pt" href="https://doi.org/10.1016/j.apenergy.2026.128505">Assessing building-to-grid energy efficiency and flexibility potential through bottom-up urban building energy modelling</a>
+            <span class="au"><b>Wang M</b> (corresponding author), Zhou J, Tang Y, et al.</span>
+            <span class="ve"><em>Applied Energy</em> 425 (2026) 128505</span>
+          </li>
+          <li>
+            <a class="pt" href="https://doi.org/10.1016/j.aei.2026.105384">End-to-end climate-aware agentic workflow for urban building energy modelling enabled by large language models</a>
+            <span class="au">Zhou J, Dou J, …, <b>Wang M</b> (corresponding author)</span>
+            <span class="ve"><em>Advanced Engineering Informatics</em> 77 (2027) 105384</span>
+          </li>
+          <li>
+            <a class="pt" href="https://doi.org/10.1016/j.renene.2025.124744">A novel co-optimisation framework for integrated energy systems coupled with multiple demand-side technologies under carbon tax</a>
+            <span class="au"><b>Wang M</b>, Tang Y, Guo H, et al.</span>
+            <span class="ve"><em>Renewable Energy</em> 257 (2026) 124744</span>
+          </li>
+          <li>
+            <a class="pt" href="https://doi.org/10.1016/j.apenergy.2021.117579">Unlocking emerging impacts of carbon tax on integrated energy systems through supply and demand co-optimization</a>
+            <span class="au"><b>Wang M</b>, Yu H, Yang Y, et al.</span>
+            <span class="ve"><em>Applied Energy</em> 302 (2021) 117579</span>
+          </li>
+          <li>
+            <a class="pt" href="https://doi.org/10.1016/j.autcon.2025.106712">Automated and scalable BIM2BEM framework with zoning-based model simplification leveraging knowledge graph integration</a>
             <span class="au"><b>Wang M</b> (corresponding author), Lilis G, et al.</span>
             <span class="ve"><em>Automation in Construction</em> 182 (2026) 106712</span>
           </li>
           <li>
-            <span class="pt">Large language model orchestrated workflow integrating RAG and model context protocol tools for urban-scale simulation-based resilience assessment</span>
-            <span class="au">Zhou J, Chen J, <b>Wang M</b>, et al.</span>
-            <span class="ve"><em>Building and Environment</em> 297 (2026) 114553</span>
-          </li>
-          <li>
-            <span class="pt">Projecting city-scale energy performance under future weather scenarios through UBEM incorporating archetypes</span>
-            <span class="au">Zhou J, Chen J, <b>Wang M</b> (corresponding author), et al.</span>
-            <span class="ve"><em>Sustainable Cities and Society</em> 134 (2025) 106941</span>
+            <a class="pt" href="https://doi.org/10.1016/j.apenergy.2025.127171">Automating HVAC enrichment in building energy models from imperfect BIM data through topology completeness validation</a>
+            <span class="au"><b>Wang M</b> (corresponding author), Lilis G, et al.</span>
+            <span class="ve"><em>Applied Energy</em> 404 (2026) 127171</span>
           </li>
         </ol>
         <p class="more">Full list on <a href="https://scholar.google.co.uk/citations?user=y93GBXsAAAAJ&amp;hl=en">Google Scholar</a>.</p>
