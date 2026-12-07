@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207k">
+  <link rel="stylesheet" href="assets/style.css?v=20261207l">
 </head>
 <body>
   <header class="topbar">
@@ -289,5 +289,36 @@
   <footer class="footer">
     <div class="inner"><p>© 2026 Meng Wang. Updated December 2026. Background map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p></div>
   </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged figure">
+    <figure>
+      <button class="lb-close" type="button" aria-label="Close">×</button>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+  </dialog>
+  <script>
+    /* Figures open enlarged on this page; × , Esc or a click outside closes. Without JS the link opens the image. */
+    (() => {
+      const dlg = document.getElementById("lightbox");
+      if (!dlg || typeof dlg.showModal !== "function") return;
+      const img = dlg.querySelector("img"), cap = dlg.querySelector("figcaption");
+      document.addEventListener("click", (e) => {
+        const a = e.target.closest(".media.fig a");
+        if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        const thumb = a.querySelector("img"), c = a.closest(".pn")?.querySelector(".cap");
+        img.src = a.getAttribute("href");
+        img.alt = thumb ? thumb.alt : "";
+        cap.textContent = c ? c.textContent : "";
+        cap.hidden = !c;
+        dlg.showModal();
+      });
+      dlg.addEventListener("click", (e) => {
+        if (e.target === dlg || e.target.closest(".lb-close")) dlg.close();
+      });
+      dlg.addEventListener("close", () => img.removeAttribute("src"));
+    })();
+  </script>
 </body>
 </html>
