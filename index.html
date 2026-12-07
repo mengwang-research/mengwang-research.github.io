@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207d">
+  <link rel="stylesheet" href="assets/style.css?v=20261207f">
 </head>
 <body>
   <header class="topbar">
@@ -51,7 +51,7 @@
         </div>
 
         <div class="sheet" aria-label="Platforms at a glance">
-          <a class="tile" href="#shanghai-energy-map"><img src="assets/img/shanghai-energy-map.jpg" alt="3D energy map of central Shanghai with buildings coloured by heating energy use"><span>City Building Energy Map</span></a>
+          <a class="tile" href="#shanghai-energy-map"><img src="assets/img/tile-gis2sim.jpg" alt="Building energy map of central Shanghai blending into a textured 3D city model of Guangzhou"><span>City Building Energy Map</span></a>
           <a class="tile" href="#shanghai-resilience"><img src="assets/img/tile-resilience.jpg" alt="Night view of central Shanghai with simulated residents moving along glowing streets"><span>Urban Resilience Simulation</span></a>
           <a class="tile" href="#world-model-sandbox"><img src="assets/img/tile-sandbox.jpg" alt="3D model of a Shanghai district with buildings, roads and rivers on a dark map"><span>Urban World Model Sandbox</span></a>
         </div>
@@ -95,22 +95,34 @@
         <section class="group" id="urban" aria-labelledby="urban-h">
           <div class="group-head"><h3 id="urban-h">Urban scale</h3><p>City and district models of energy demand, human activity, infrastructure and planning.</p></div>
 
-        <article class="plat" id="shanghai-energy-map">
-          <div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="3D energy map of central Shanghai with buildings coloured by heating energy use intensity" loading="lazy"></div>
+        <article class="plat wide" id="shanghai-energy-map">
+          <div class="mt" role="group" aria-label="Platform views">
+            <input type="radio" name="cem-view" id="cem-map" checked>
+            <input type="radio" name="cem-view" id="cem-3d">
+            <div class="mt-bar"><label for="cem-map">Energy map</label><label for="cem-3d">3D city model</label></div>
+            <div class="mt-panels">
+              <div class="pn"><div class="media"><img src="assets/img/shanghai-energy-map.jpg" alt="3D energy map of central Shanghai with buildings coloured by heating energy use intensity" loading="lazy"></div><p class="cap">Simulated heating energy use of each building in central Shanghai.</p></div>
+              <div class="pn"><div class="media"><video controls preload="none" playsinline poster="assets/img/urban-digitalisation.jpg" aria-label="Building blocks extruded over aerial imagery, followed by close views of a textured 3D city model"><source src="assets/video/urban-digitalisation.mp4" type="video/mp4"></video></div><p class="cap">From building blocks over aerial imagery to a textured 3D city model.</p></div>
+            </div>
+          </div>
           <div>
+            <span id="urban-digitalisation"></span>
             <h4>City Building Energy Map</h4>
             <p>Interactive visualisation and spatial analysis of city-scale building energy patterns across Chinese
-              cities: simulated heating and cooling loads building by building, building types and detailed 3D city
-              models.</p>
+              cities: simulated heating and cooling loads building by building, building types, and high-resolution
+              3D city models of urban infrastructure.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2022–present</dd></div>
               <div><dt>Role</dt><dd>Technical Lead</dd></div>
-              <div><dt>Cities</dt><dd>Shanghai, Guangzhou, Xiamen, Fuzhou, Wuhan, Chongqing, Nanjing</dd></div>
+              <div><dt>Cities</dt><dd>Mainly large cities in central and southern China, with more being added</dd></div>
             </dl>
-            <a class="btn" href="https://www.gis2sim.com/" target="_blank" rel="noopener">Open live demo ↗</a>
-            <p class="note">Choose EN at the top right for English, then pick a city.
-              <a href="http://8.138.56.183:8090/webgl/examples/webgl/shanghaiHeating.html" target="_blank" rel="noopener">Shanghai 3D view ↗</a>;
-              its buildings can take about 30 seconds to appear.</p>
+            <div class="btns">
+              <a class="btn" href="https://www.gis2sim.com/" target="_blank" rel="noopener">Open energy map ↗</a>
+              <a class="btn alt" href="https://www.gis2sim.com/#/city/guangzhou/model" target="_blank" rel="noopener">Open 3D city model ↗</a>
+            </div>
+            <p class="note">Choose EN at the top for English. The Guangzhou 3D model takes about 20 seconds to load;
+              the <a href="http://8.138.56.183:8090/webgl/examples/webgl/shanghaiHeating.html" target="_blank" rel="noopener">Shanghai 3D energy view ↗</a>
+              about 30 seconds.</p>
           </div>
         </article>
 
@@ -156,18 +168,6 @@
           </div>
         </article>
 
-        <article class="plat" id="urban-digitalisation">
-          <div class="media"><video controls preload="none" playsinline poster="assets/img/urban-digitalisation.jpg" aria-label="Building blocks extruded over aerial imagery, followed by close views of a textured 3D city model"><source src="assets/video/urban-digitalisation.mp4" type="video/mp4"></video></div>
-          <div>
-            <h4>Urban Digitalisation Platform</h4>
-            <p>High-resolution 3D visualisation of urban infrastructure.</p>
-            <dl class="tb">
-              <div><dt>Period</dt><dd>2025–present</dd></div>
-              <div><dt>Media</dt><dd>Video</dd></div>
-            </dl>
-          </div>
-        </article>
-
         <article class="plat" id="planning-toolkit">
           <div class="media"><img src="assets/img/planning-toolkit.svg" alt="Line drawing of a district heating network" loading="lazy"></div>
           <div>
@@ -188,18 +188,18 @@
 
         <article class="plat" id="mps">
           <div class="mt" role="group" aria-label="MPS figures">
-            <input type="radio" name="mps-fig" id="mps-london" checked>
-            <input type="radio" name="mps-fig" id="mps-model">
+            <input type="radio" name="mps-fig" id="mps-outdoor" checked>
+            <input type="radio" name="mps-fig" id="mps-site">
             <input type="radio" name="mps-fig" id="mps-energy">
             <input type="radio" name="mps-fig" id="mps-overheat">
             <input type="radio" name="mps-fig" id="mps-iaq">
-            <div class="mt-bar"><label for="mps-london">London PM2.5</label><label for="mps-model">School model</label><label for="mps-energy">Energy</label><label for="mps-overheat">Overheating</label><label for="mps-iaq">Indoor air</label></div>
+            <div class="mt-bar"><label for="mps-outdoor">Outdoor air</label><label for="mps-site">School site</label><label for="mps-energy">Energy</label><label for="mps-overheat">Overheating</label><label for="mps-iaq">Indoor air</label></div>
             <div class="mt-panels">
-              <div class="pn pn-london"><div class="media fig"><img src="assets/img/mps-london.jpg" alt="Map of London primary schools coloured by pupil PM2.5 exposure and outdoor PM2.5" loading="lazy"></div><p class="cap">Pupil PM2.5 exposure at each primary school in London, against outdoor PM2.5.</p></div>
-              <div class="pn pn-model"><div class="media fig"><img src="assets/img/mps-model.jpg" alt="EnergyPlus model of a school with its rooms and windows" loading="lazy"></div><p class="cap">EnergyPlus model generated for one school.</p></div>
+              <div class="pn pn-outdoor"><div class="media fig"><a href="assets/img/mps-outdoor.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-outdoor.jpg" alt="Three maps of Great Britain and England: the ERA5 weather grid, the Defra PCM 1 km PM2.5 grid with AURN monitoring stations, and the CAMS outdoor CO2 grid" loading="lazy"></a></div><p class="cap">National grids give each school its own hourly weather, outdoor PM2.5 and outdoor CO₂.</p></div>
+              <div class="pn pn-site"><div class="media fig"><a href="assets/img/mps-site.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-site.jpg" alt="Map of one school site showing buildings, playing field, other school grounds and tree canopy" loading="lazy"></a></div><p class="cap">One school site as the model sees it: buildings, playing field, grounds and tree canopy.</p></div>
               <div class="pn pn-energy"><div class="media fig"><img src="assets/img/mps-energy.jpg" alt="Bar chart of one school’s annual energy use by end use" loading="lazy"></div><p class="cap">Annual energy use of one school by end use, MWh.</p></div>
               <div class="pn pn-overheat"><div class="media fig"><img src="assets/img/mps-overheat.jpg" alt="Hourly classroom and outdoor temperature over a year" loading="lazy"></div><p class="cap">Hourly classroom temperature against outdoor air over a year.</p></div>
-              <div class="pn pn-iaq"><div class="media fig"><img src="assets/img/mps-iaq.jpg" alt="Indoor CO2 and PM2.5 over an average school day against outdoor levels" loading="lazy"></div><p class="cap">Indoor CO₂ and PM2.5 over an average school day.</p></div>
+              <div class="pn pn-iaq"><div class="media fig"><a href="assets/img/mps-indoor.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-indoor.jpg" alt="Two maps of London primary schools, coloured by pupil PM2.5 exposure and by high CO2 in classrooms; darker dots are higher" loading="lazy"></a></div><p class="cap">Pupil PM2.5 exposure and high classroom CO₂ at about 1,400 primary schools in London; darker dots are higher.</p></div>
             </div>
           </div>
           <div>
@@ -214,7 +214,7 @@
               <div><dt>Programme</dt><dd>CHILI Hub, UKRI and NIHR</dd></div>
               <div><dt>Media</dt><dd><a href="#contact">Video on request</a></dd></div>
             </dl>
-            <p class="note">Figures are model outputs; the national datasets behind them are restricted and not shared.
+            <p class="note">Figures show model inputs and outputs; click a figure to enlarge it. The school datasets behind them are restricted and not shared.
               In development: flood exposure of school sites and bus access for pupils.</p>
           </div>
         </article>
