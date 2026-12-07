@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207c">
+  <link rel="stylesheet" href="assets/style.css?v=20261207d">
 </head>
 <body>
   <header class="topbar">
@@ -187,18 +187,35 @@
           <div class="group-head"><h3 id="stock-h">Building-stock scale</h3><p>Models of whole national building stocks, from schools in England to buildings across China under future climates.</p></div>
 
         <article class="plat" id="mps">
-          <div class="media"><img src="assets/img/mps.svg" alt="Line drawing of three school buildings from different eras" loading="lazy"></div>
+          <div class="mt" role="group" aria-label="MPS figures">
+            <input type="radio" name="mps-fig" id="mps-london" checked>
+            <input type="radio" name="mps-fig" id="mps-model">
+            <input type="radio" name="mps-fig" id="mps-energy">
+            <input type="radio" name="mps-fig" id="mps-overheat">
+            <input type="radio" name="mps-fig" id="mps-iaq">
+            <div class="mt-bar"><label for="mps-london">London PM2.5</label><label for="mps-model">School model</label><label for="mps-energy">Energy</label><label for="mps-overheat">Overheating</label><label for="mps-iaq">Indoor air</label></div>
+            <div class="mt-panels">
+              <div class="pn pn-london"><div class="media fig"><img src="assets/img/mps-london.jpg" alt="Map of London primary schools coloured by pupil PM2.5 exposure and outdoor PM2.5" loading="lazy"></div><p class="cap">Pupil PM2.5 exposure at each primary school in London, against outdoor PM2.5.</p></div>
+              <div class="pn pn-model"><div class="media fig"><img src="assets/img/mps-model.jpg" alt="EnergyPlus model of a school with its rooms and windows" loading="lazy"></div><p class="cap">EnergyPlus model generated for one school.</p></div>
+              <div class="pn pn-energy"><div class="media fig"><img src="assets/img/mps-energy.jpg" alt="Bar chart of one school’s annual energy use by end use" loading="lazy"></div><p class="cap">Annual energy use of one school by end use, MWh.</p></div>
+              <div class="pn pn-overheat"><div class="media fig"><img src="assets/img/mps-overheat.jpg" alt="Hourly classroom and outdoor temperature over a year" loading="lazy"></div><p class="cap">Hourly classroom temperature against outdoor air over a year.</p></div>
+              <div class="pn pn-iaq"><div class="media fig"><img src="assets/img/mps-iaq.jpg" alt="Indoor CO2 and PM2.5 over an average school day against outdoor levels" loading="lazy"></div><p class="cap">Indoor CO₂ and PM2.5 over an average school day.</p></div>
+            </div>
+          </div>
           <div>
             <h4>Modelling Platform for Schools (MPS)</h4>
-            <p>Building-stock modelling platform for UK schools, integrating energy, indoor environmental quality
-              and life-cycle carbon assessment. The platform uses restricted national datasets, so it is shown
-              by demonstration only.</p>
+            <p>A modelling platform for the school building stock in England. From national datasets it builds an
+              EnergyPlus model of each school and simulates energy use, overheating in present and future hot summers,
+              indoor CO₂ and PM2.5 room by room, and retrofit pathways to net zero by 2050. The same model runs for
+              one school, a local authority such as Bradford, or more than 16,000 schools across England.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2025–present</dd></div>
               <div><dt>Role</dt><dd>Technical Lead</dd></div>
               <div><dt>Programme</dt><dd>CHILI Hub, UKRI and NIHR</dd></div>
-              <div><dt>Media</dt><dd>Demonstration on request</dd></div>
+              <div><dt>Media</dt><dd><a href="#contact">Video on request</a></dd></div>
             </dl>
+            <p class="note">Figures are model outputs; the national datasets behind them are restricted and not shared.
+              In development: flood exposure of school sites and bus access for pupils.</p>
           </div>
         </article>
 

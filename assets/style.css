@@ -93,6 +93,18 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 .media img, .media video { width: 100%; height: 100%; object-fit: cover; }
 .media video { object-fit: contain; }
 .media.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: var(--tint); color: var(--muted); border: 1px dashed var(--rule); font-size: 0.94rem; }
+/* figure tabs (MPS card): CSS-only radio tabs */
+.media.fig { background: #fff; border: 1px solid var(--rule); }
+.media.fig img { object-fit: contain; }
+.mt input { position: absolute; opacity: 0; pointer-events: none; }
+.mt-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.mt-bar label { cursor: pointer; padding: 5px 12px; border: 1px solid var(--rule); border-radius: 999px; color: var(--muted); font-size: 0.84rem; font-weight: 500; transition: color 0.2s, border-color 0.2s, background-color 0.2s; }
+.mt-bar label:hover { border-color: var(--link); color: var(--link); }
+.pn { display: none; }
+.plat .cap { margin-top: 8px; color: var(--muted); font-size: 0.84rem; }
+#mps-london:checked ~ .mt-panels .pn-london, #mps-model:checked ~ .mt-panels .pn-model, #mps-energy:checked ~ .mt-panels .pn-energy, #mps-overheat:checked ~ .mt-panels .pn-overheat, #mps-iaq:checked ~ .mt-panels .pn-iaq { display: block; }
+#mps-london:checked ~ .mt-bar [for=mps-london], #mps-model:checked ~ .mt-bar [for=mps-model], #mps-energy:checked ~ .mt-bar [for=mps-energy], #mps-overheat:checked ~ .mt-bar [for=mps-overheat], #mps-iaq:checked ~ .mt-bar [for=mps-iaq] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+#mps-london:focus-visible ~ .mt-bar [for=mps-london], #mps-model:focus-visible ~ .mt-bar [for=mps-model], #mps-energy:focus-visible ~ .mt-bar [for=mps-energy], #mps-overheat:focus-visible ~ .mt-bar [for=mps-overheat], #mps-iaq:focus-visible ~ .mt-bar [for=mps-iaq] { outline: 3px solid var(--heat); outline-offset: 2px; }
 .plat h4 { font-size: 1.25rem; font-weight: 600; margin-bottom: 10px; }
 .plat p { margin: 0; }
 
