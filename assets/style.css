@@ -167,6 +167,29 @@ body:has(.lightbox[open]) { overflow: hidden; }
 .footer p { margin: 0; }
 .footer a { color: inherit; }
 
+/* Cards scale with their group. --u is 1px at the full 1200 px layout and shrinks in proportion below it, so
+   the text column (type, spacing, table, buttons), the column gap and the group intros scale with the figure
+   column and both columns stay level at any two-column width. Below 1172 px (type under 14.5 px) cards stack. */
+.group { container-type: inline-size; --u: min(1px, 100cqi / 1200); }
+@media (min-width: 1172px) {
+  .plat.wide, .plat:only-of-type { column-gap: calc(32 * var(--u)); }
+  .plat > div:last-child { font-size: calc(16.5 * var(--u)); }
+  .plat > div:last-child > h4 { font-size: calc(20 * var(--u)); margin-bottom: calc(10 * var(--u)); }
+  .plat > div:last-child > h4 ~ p + p { margin-top: calc(10 * var(--u)); }
+  .plat > div:last-child > h4 ~ p:last-of-type { padding-bottom: calc(12 * var(--u)); }
+  .plat .tb div { padding: calc(8 * var(--u)) calc(12 * var(--u)); }
+  .plat .tb dt { font-size: calc(13 * var(--u)); }
+  .plat .tb dd { font-size: calc(15.2 * var(--u)); }
+  .plat > div:last-child > .btns { gap: calc(8 * var(--u)); padding-top: calc(16 * var(--u)); }
+  .plat .btns .btn { min-height: calc(44 * var(--u)); padding: 0 calc(12 * var(--u)); gap: calc(8 * var(--u)); font-size: calc(14.4 * var(--u)); }
+  .group-head { column-gap: calc(20 * var(--u)); }
+  .group-head h3 { font-size: calc(21.6 * var(--u)); }
+  .group-head p { font-size: calc(16.5 * var(--u)); }
+}
+@media (max-width: 1171.98px) {
+  .plat.wide, .plat:only-of-type { grid-template-columns: minmax(0, 1fr); }
+  .plat > div:last-child { max-width: 760px; }
+}
 @media (max-width: 900px) {
   .plat.wide { grid-template-columns: minmax(0, 1fr); }
   :root { --hero-fade: linear-gradient(color-mix(in srgb, var(--hero-bg) 74%, transparent), color-mix(in srgb, var(--hero-bg) 74%, transparent)); }

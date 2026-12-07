@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207r">
+  <link rel="stylesheet" href="assets/style.css?v=20261207s">
 </head>
 <body>
   <header class="topbar">
@@ -366,6 +366,26 @@
         if (e.target === dlg || e.target.closest(".lb-close")) dlg.close();
       });
       dlg.addEventListener("close", () => img.removeAttribute("src"));
+    })();
+    /* Safety net for the scaled cards: if a browser's text metrics leave the text column ending below the
+       figure column, shrink that column by up to 6% until the two end level. */
+    (() => {
+      const wide = matchMedia("(min-width: 1172px)");
+      const cards = [...document.querySelectorAll("article.plat")].filter((c) => c.children.length === 2);
+      const fit = (c) => {
+        const L = c.firstElementChild, R = c.lastElementChild;
+        R.style.removeProperty("--u");
+        if (!wide.matches) return;
+        const over = () => R.lastElementChild.getBoundingClientRect().bottom - L.lastElementChild.getBoundingClientRect().bottom > 1;
+        for (let k = 1; k <= 6 && over(); k++) R.style.setProperty("--u", `calc(min(1px, 100cqi / 1200) * ${1 - k / 100})`);
+      };
+      const fitAll = () => cards.forEach(fit);
+      let raf = 0;
+      addEventListener("resize", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(fitAll); });
+      cards.forEach((c) => c.addEventListener("change", () => fit(c)));
+      document.fonts?.ready.then(fitAll);
+      addEventListener("load", fitAll);
+      fitAll();
     })();
   </script>
 </body>
