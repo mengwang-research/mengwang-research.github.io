@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261207t">
+  <link rel="stylesheet" href="assets/style.css?v=20261208a">
 </head>
 <body>
   <header class="topbar">
@@ -192,13 +192,17 @@
             <input type="radio" name="mps-fig" id="mps-energy">
             <input type="radio" name="mps-fig" id="mps-overheat">
             <input type="radio" name="mps-fig" id="mps-iaq">
-            <div class="mt-bar"><label for="mps-outdoor">Outdoor air</label><label for="mps-site">School site</label><label for="mps-energy">Energy</label><label for="mps-overheat">Overheating</label><label for="mps-iaq">Indoor air</label></div>
+            <input type="radio" name="mps-fig" id="mps-flood">
+            <input type="radio" name="mps-fig" id="mps-bus">
+            <div class="mt-bar"><label for="mps-outdoor">Outdoor air</label><label for="mps-site">School site</label><label for="mps-energy">Energy</label><label for="mps-overheat">Overheating</label><label for="mps-iaq">Indoor air</label><label for="mps-flood">Flood</label><label for="mps-bus">Bus</label></div>
             <div class="mt-panels">
               <div class="pn pn-outdoor"><div class="media fig"><a href="assets/img/mps-outdoor.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-outdoor.jpg" alt="Three maps of England at the same scale: the ERA5 weather grid, the Defra PCM 1 km PM2.5 grid with AURN monitoring stations, and the CAMS outdoor CO2 grid; darker is higher" loading="lazy"></a></div><p class="cap">National grids give each school its own hourly weather, outdoor PM2.5 and outdoor CO₂.</p></div>
               <div class="pn pn-site"><div class="media fig"><a href="assets/img/mps-site.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-site.jpg" alt="Every school in England as a dot, zooming into a 20 km area and then into one school site showing buildings, playing field, grounds and tree canopy" loading="lazy"></a></div><p class="cap">From every school in England to one site, as the model sees it: buildings, playing field, grounds and tree canopy.</p></div>
               <div class="pn pn-energy"><div class="media fig"><a href="assets/img/mps-energy.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-energy.jpg" alt="Map of London primary schools coloured by simulated energy use per floor area; darker dots are higher" loading="lazy"></a></div><p class="cap">Simulated energy use per floor area at about 1,400 primary schools in London; darker dots are higher.</p></div>
               <div class="pn pn-overheat"><div class="media fig"><a href="assets/img/mps-overheat.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-overheat.jpg" alt="Map of London primary schools coloured by overheating hours in occupied rooms; darker dots are more hours" loading="lazy"></a></div><p class="cap">Hours above 26 °C in occupied rooms over a typical year, at the same schools; darker dots are more hours.</p></div>
               <div class="pn pn-iaq"><div class="media fig"><a href="assets/img/mps-indoor.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-indoor.jpg" alt="Two maps of London primary schools, coloured by pupil PM2.5 exposure and by high CO2 in classrooms; darker dots are higher" loading="lazy"></a></div><p class="cap">Pupil PM2.5 exposure and high classroom CO₂ at about 1,400 primary schools in London; darker dots are higher.</p></div>
+              <div class="pn pn-flood"><div class="media fig"><a href="assets/img/mps-flood.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-flood.jpg" alt="Map of England with Environment Agency recorded flood outlines and every school as a dot, zooming into a 20 km area around Gloucester where flood outlines along the River Severn lie close to schools" loading="lazy"></a></div><p class="cap">Recorded flood outlines across England, and around schools in Gloucester.</p></div>
+              <div class="pn pn-bus"><div class="media fig"><a href="assets/img/mps-bus.jpg" target="_blank" rel="noopener"><img src="assets/img/mps-bus.jpg" alt="Map of London with bus routes and every school, zooming into a 6 km area of Hackney where bus stops are shaded by the number of departures between 07:00 and 09:00" loading="lazy"></a></div><p class="cap">Bus stops near London schools, shaded by departures in the morning school run.</p></div>
             </div>
           </div>
           <div>
@@ -206,7 +210,8 @@
             <p>A modelling platform for the school building stock in England. From national datasets it builds an
               EnergyPlus model of each school and simulates energy use, overheating in present and future hot summers,
               indoor CO₂ and PM2.5 room by room, and retrofit pathways to net zero by 2050. The same model runs for
-              one school, a local authority such as Bradford, or more than 16,000 schools across England.</p>
+              one school, a local authority such as Bradford, or more than 16,000 schools across England. Recorded
+              floods and school-run bus services around each school are now being added.</p>
             <dl class="tb">
               <div><dt>Period</dt><dd>2025–present</dd></div>
               <div><dt>Role</dt><dd>Technical Lead</dd></div>
