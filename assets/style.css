@@ -161,6 +161,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
 .duo h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 14px; }
 .duo h3 { font-size: 1.08rem; font-weight: 600; margin-bottom: 4px; letter-spacing: -0.01em; }
 .duo p { margin: 0; }
+.duo p + h3 { margin-top: 20px; }
 .duo .addr { color: var(--muted); margin-top: 6px; }
 
 .footer { background: var(--hero-bg); color: var(--muted); border-top: 1px solid var(--rule); font-size: 0.875rem; padding-block: 22px; }
